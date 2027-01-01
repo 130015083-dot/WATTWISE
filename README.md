@@ -72,7 +72,7 @@ The trained Random Forest model is saved as wattwise_random_forest.pkl when the 
 
 The trained Random Forest model can be accessed here:
 
-[Download WATTWISE Model](YOUR_GOOGLE_DRIVE_LINK)
+[Download WATTWISE Model](https://drive.google.com/file/d/1zxV7xwjbt5XAaFepcaHipfmoqYdddbLf/view?usp=sharing)
 ## 🔍 Key Learnings
 
 Through WATTWISE, I gained practical experience in:
