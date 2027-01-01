@@ -68,6 +68,11 @@ Random Forest achieved the lowest MAE and RMSE among the three tested approaches
 
 The trained Random Forest model is saved as wattwise_random_forest.pkl when the notebook is executed. The saved model was reloaded, and its predictions were verified against those of the original model.
 
+## 💾 Trained Model
+
+The trained Random Forest model can be accessed here:
+
+[Download WATTWISE Model](YOUR_GOOGLE_DRIVE_LINK)
 ## 🔍 Key Learnings
 
 Through WATTWISE, I gained practical experience in:
